@@ -27,8 +27,9 @@ const Header = () => {
         <ul className="nav-links">
           <li><Link to="/">Home</Link></li>
           <li><Link to="/#flavors">Flavors</Link></li>
-          <li><Link to="/#cakes">Cakes</Link></li>
-          <li><Link to="/#order">Order</Link></li>
+          <li><Link to="/custom-cake">Custom Cake</Link></li>
+          <li><Link to="/gift-card">Gift Cards</Link></li>
+          <li><Link to="/about">About</Link></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
         <Link to="/#order" className="cta-button">Order Now</Link>
